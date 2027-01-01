@@ -1,0 +1,12 @@
+[project]
+name = "robo-cat"
+version = "0.1.0"
+requires-python = "==3.13"
+dependencies = [
+    "mujoco>=4.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "mujoco-stubs==4.2.0.*",
+]
